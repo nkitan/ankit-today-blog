@@ -22,3 +22,7 @@ Powered by Zola, Hosted on Netlify
 from Wolfgang's channel on [youtube](https://www.youtube.com/c/WolfgangsChannel)
 and [github](https://github.com/notthebee)
 
+
+## License
+
+MIT — see [LICENSE](LICENSE).
