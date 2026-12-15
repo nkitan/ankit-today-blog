@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ config.title }}</title>
     <link rel="stylesheet" href="{{ get_url(path="style.css", cachebust=true) }}" />
-    <link rel="shortcut icon" type="image/png" href="{{ get_url(path="favicon.png") }}"/>
+    <link rel="shortcut icon" type="image/jpeg" href="{{ get_url(path="favicon.jpg") }}"/>
     <script
       src="https://kit.fontawesome.com/93866eaaa9.js"
       crossorigin="anonymous"
@@ -17,7 +17,7 @@
       <div class="nav-left">
         <ul>
           <li>
-            <a href="/"><img class="logo" src="{{ get_url(path="favicon.jpg") }}" alt="" /><spanclass="sitename">{{ config.title }}</span></a>
+            <a href="/"><img class="logo" src="{{ get_url(path="favicon.jpg") }}" alt="" /><span class="sitename">{{ config.title }}</span></a>
           </li>
         </ul>
       </div>
@@ -47,7 +47,7 @@
     </section>
     <footer>
 	    <p>Powered by <a target="_blank" href="https://www.getzola.org/">Zola</a></p>
-        <p><a href="/aboutme">About Me</a> ·
+        <p><a href="/aboutme">About Me</a> ·</p>
     </footer>
     <script src="{{ get_url(path="darktheme.js", cachebust=true) }}" crossorigin="anonymous"></script>
     <script src="{{ get_url(path="nav-toggle.js", cachebust=true) }}" crossorigin="anonymous"></script>
